@@ -1,5 +1,7 @@
 # Digital-Design
 
 Session 1 - Learnt about the main logic gates, follow through the nandgame excercises up until adding 2x 4 bit numbers, had to solve the K-map for a full adder (carry out and sum) 
+
 Session 2 - Multiplexer (Selector) and Demultiplexer (Switch)
+
 Session 3 - ALU, started sequential logic (RS Latch, D-Latch and D-Flip-Flop, need to revisit this some bits are confusing.) Then worked on register and counter.
