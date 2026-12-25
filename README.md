@@ -7,3 +7,5 @@ Session 2 - Multiplexer (Selector) and Demultiplexer (Switch)
 Session 3 - ALU, started sequential logic (RS Latch, D-Latch and D-Flip-Flop, need to revisit this some bits are confusing.) Then worked on register and counter.
 
 Session 4 - Started on Verilog using HDLBits, basics of module, assign and wire.
+
+Session 5 - Learnt more about vectors (incl reg/wire), concatenation and replication still shaky on the actual syntax and structure but I understand the general idea behind it
