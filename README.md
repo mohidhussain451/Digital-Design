@@ -11,3 +11,5 @@ Session 4 - Started on Verilog using HDLBits, basics of module, assign and wire.
 Session 5 - Learnt more about vectors (incl reg/wire), concatenation and replication still shaky on the actual syntax and structure but I understand the general idea behind it.
 
 Session 6 - Covered instantiation (position and name), always blocks (clocked and combinational), case/casez and preventing latches.
+
+Session 7 - Work on D-Flip Flops, Shifters and Counters, I still don't quite get sequential logic entirely but I have a rough understanding. 
