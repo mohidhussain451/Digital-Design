@@ -13,3 +13,5 @@ Session 5 - Learnt more about vectors (incl reg/wire), concatenation and replica
 Session 6 - Covered instantiation (position and name), always blocks (clocked and combinational), case/casez and preventing latches.
 
 Session 7 - Work on D-Flip Flops, Shifters and Counters, I still don't quite get sequential logic entirely but I have a rough understanding. 
+
+Session 8 - To be honest I didn't really do anything today, just couldn't be bothered really.
