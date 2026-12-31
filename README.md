@@ -15,3 +15,5 @@ Session 6 - Covered instantiation (position and name), always blocks (clocked an
 Session 7 - Work on D-Flip Flops, Shifters and Counters, I still don't quite get sequential logic entirely but I have a rough understanding. 
 
 Session 8 - To be honest I didn't really do anything today, just couldn't be bothered really.
+
+Session 9 - Was my birthday today so I didn't do much, just the general idea of what a FSM is, but I still need to understand state diagrams and moore/mealy.
